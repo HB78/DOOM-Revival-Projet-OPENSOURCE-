@@ -1,0 +1,5 @@
+{
+  "name": "React Doom II Clone",
+  "description": "A retro-style FPS raycasting engine built with React and TypeScript. Features a classic Doom-like aesthetic, a functioning 2.5D engine, and Gemini-powered mission briefings.",
+  "requestFramePermissions": []
+}
